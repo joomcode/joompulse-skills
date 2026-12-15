@@ -1,13 +1,15 @@
 {
   "name": "joompulse-skills",
   "description": "Public JoomPulse agent skills for product research and marketplace workflows.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
-    "name": "Joom",
+    "name": "JoomPulse",
     "url": "https://joompulse.com"
   },
   "homepage": "https://github.com/joomcode/joompulse-skills",
   "repository": "https://github.com/joomcode/joompulse-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://joompulse.com/politica-de-privacidade",
   "license": "MIT",
   "keywords": [
     "joompulse",

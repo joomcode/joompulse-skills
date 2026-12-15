@@ -14,11 +14,11 @@ sellers and teams.
 3. Tell Claude: "Download all skills from this repository." Claude will give you `.zip` files.
 4. Import them in the **Customize** tab → **Skills** → **"+"** button → **Add new skill** → **Upload skill**, then choose the `.zip` files from your file manager.
 
-![Open the Customize tab](assets/install/customize.png)
+![Open the Customize tab](https://raw.githubusercontent.com/joomcode/joompulse-skills/0a679a081bdd9f3b5eca55c9cc4ff28c74428c23/assets/install/customize.png)
 
-![Open Skills](assets/install/skills.png)
+![Open Skills](https://raw.githubusercontent.com/joomcode/joompulse-skills/0a679a081bdd9f3b5eca55c9cc4ff28c74428c23/assets/install/skills.png)
 
-![Create skill, then Upload a skill and choose your .zip files](assets/install/add_new_skill.png)
+![Create skill, then Upload a skill and choose your .zip files](https://raw.githubusercontent.com/joomcode/joompulse-skills/0a679a081bdd9f3b5eca55c9cc4ff28c74428c23/assets/install/add_new_skill.png)
 
 ### Via Claude terminal
 If you have the Claude terminal installed, run these commands in it one at a time:
@@ -56,18 +56,18 @@ If you installed via the Claude terminal, the connector is already configured; j
 **1. Open Claude settings**
 Launch the app or open **claude.ai** and go to **Settings → Connectors**, or use the [Direct link to add connector](https://claude.ai/customize/connectors?modal=add-custom-connector).
 
-![Open Claude settings → Connectors](assets/mcp/connector.png)
+![Open Claude settings → Connectors](https://raw.githubusercontent.com/joomcode/joompulse-skills/0a679a081bdd9f3b5eca55c9cc4ff28c74428c23/assets/mcp/connector.png)
 
 **2. Add the custom connector**
 Click **+ → Add custom connector**, name it **JoomPulse**, and paste the URL:
 `https://joompulse.com/mcp`
 
-![Add the custom connector](assets/mcp/config.png)
+![Add the custom connector](https://raw.githubusercontent.com/joomcode/joompulse-skills/0a679a081bdd9f3b5eca55c9cc4ff28c74428c23/assets/mcp/config.png)
 
 **3. Connect and sign in**
 Click **Add → Connect**, sign in with your JoomPulse account — you're ready to delegate tasks from chat.
 
-![Connect and sign in](assets/mcp/auth.png)
+![Connect and sign in](https://raw.githubusercontent.com/joomcode/joompulse-skills/0a679a081bdd9f3b5eca55c9cc4ff28c74428c23/assets/mcp/auth.png)
 
 ## Skills
 
@@ -113,6 +113,10 @@ the skill is triggered.
 Skills should describe public behavior and user-visible workflow. They must not
 publish private service names, credentials, internal paths, private URLs, or
 implementation details that are not intended for external use.
+
+## Privacy
+
+See the [JoomPulse privacy policy](https://joompulse.com/politica-de-privacidade).
 
 ## Contributing
 
