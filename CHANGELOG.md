@@ -25,8 +25,8 @@ This project follows semantic versioning.
 - Removed links to JoomPulse seller and category pages, which do not exist.
 - Added a Cursor plugin manifest (`.cursor-plugin/plugin.json`) and a root
   `mcp.json` so the same skills and JoomPulse MCP connector install in Cursor.
-- Added a plugin icon and a privacy policy link to the Claude plugin manifest,
-  and changed the plugin author name from `Joom` to `JoomPulse`.
+- Added a privacy policy link to the Claude plugin manifest, and changed the
+  plugin author name from `Joom` to `JoomPulse`.
 - Removed the README screenshots and the CI scripts from the plugin files. The
   README now loads the screenshots from a fixed commit.
 
