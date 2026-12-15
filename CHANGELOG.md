@@ -6,6 +6,23 @@ This project follows semantic versioning.
 
 ## Unreleased
 
+## 0.3.0 - 2026-12-15
+
+- Added `seller-copilot` for broad seller questions and deeper analyses, such as
+  margins and fees, pricing, product validation, suppliers, and competitors.
+- Added Shopee Brasil support to `seller-copilot` and to the focused skills where
+  Shopee data exists.
+- Skills now render cards and charts inline when the data supports them.
+- Reports now use the language of the request, not the language of the seller or
+  the store.
+- Skills now offer a downloadable file only where the client can produce one.
+- Fixed `top-sellers-in-category`: it now checks estimates against the seller's
+  real completed sales.
+- Fixed `growing-leaf-category-tracker`: it now shows the number that the ranking
+  uses.
+- Fixed `seller-overview-tracker`: the monthly sales trend is now marked as an
+  estimate.
+- Removed links to JoomPulse seller and category pages, which do not exist.
 - Added a Cursor plugin manifest (`.cursor-plugin/plugin.json`) and a root
   `mcp.json` so the same skills and JoomPulse MCP connector install in Cursor.
 - Added a plugin icon and a privacy policy link to the Claude plugin manifest,
